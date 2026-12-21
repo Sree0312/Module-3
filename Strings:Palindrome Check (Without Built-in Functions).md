@@ -13,15 +13,16 @@ To write a Python program to check whether the string `"google"` is a **palindro
 
 ## 🧾 Program
 ```
-list1 = [10, 20, 30, 40]
-try:
-    print(list1[5])
-except IndexError:
-    print("You're out of list range")
+s = "google"
+rev = s[::-1]
+if s == rev:
+    print(f"{s} is a palindrome")
+else:
+    print(f"{s} is not a palindrome")
 ```
 ## Output
 ```
-You're out of list range
+google is not a palindrome
 ```
 ## Result
-The Python program handling IndexError with a try...except block was executed and verified successfully.
+The Python program checking whether "google" is a palindrome using string slicing was executed and verified successfully.
